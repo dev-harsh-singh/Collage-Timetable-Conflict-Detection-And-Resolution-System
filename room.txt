@@ -1,0 +1,3 @@
+101,60,Lecture
+102,30,Practical
+103,60,Lecture

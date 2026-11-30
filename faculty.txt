@@ -1,0 +1,5 @@
+1,Dr. Pooja,pooja@mail.com,CS,Java
+2,Dr. Aaksh,aaksh@mail.com,CS,Data structure using C
+3,Dr. Shagun Gupta,shagun@mail.com,CS,Machine Learning
+4,adil,adil@mail.com,cs,java
+45,56908569,956859,gfjgi,mkg

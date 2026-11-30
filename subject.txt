@@ -1,0 +1,4 @@
+MCAJ123,Oops using Java,3
+MCAC123,Data Structure using C,3
+MCAM123,Machine Learning,3
+MCAP123,Python,2
